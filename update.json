@@ -1,7 +1,7 @@
 {
   "name": "Maze of Ziox — متاهة زيوكس",
-  "version": "1.2",
+  "version": "2.5",
   "versionCode": 8,
-  "apkUrl": "https://github.com/ZeuxArena/zeux-maze-updates/releases/download/v1.2/Zeux-Maze-v1.2.apk",
+  "apkUrl": "https://github.com/ZeuxArena/zeux-maze-updates/releases/download/v2.5/Zeux-Maze-v2.5.apk",
   "notes": "أُضيفت حركات القتال: ضربات سيف متتالية وضربة ثقيلة ومهارة محطم الأرض ودحرجة، وصُحح اتجاه عصا التحريك المعكوس."
 }
