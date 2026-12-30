@@ -1,7 +1,7 @@
 {
   "name": "Maze of Ziox — متاهة زيوكس",
-  "version": "1.1",
-  "versionCode": 7,
-  "apkUrl": "https://github.com/ZeuxArena/zeux-maze-updates/releases/download/v1.1/Zeux-Maze-v1.1.apk",
-  "notes": "مساحة تجربة صغيرة: متاهة إجرائية جديدة كل مرة والبطل يتجول وحده، مع مفتاح وبوابة وصندوق وعملات وفخاخ ونقطة حفظ وخريطة بضباب حرب."
+  "version": "1.2",
+  "versionCode": 8,
+  "apkUrl": "https://github.com/ZeuxArena/zeux-maze-updates/releases/download/v1.2/Zeux-Maze-v1.2.apk",
+  "notes": "أُضيفت حركات القتال: ضربات سيف متتالية وضربة ثقيلة ومهارة محطم الأرض ودحرجة، وصُحح اتجاه عصا التحريك المعكوس."
 }
