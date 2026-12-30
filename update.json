@@ -1,7 +1,7 @@
 {
   "name": "Maze of Ziox — متاهة زيوكس",
-  "version": "3.1",
-  "versionCode": 13,
-  "apk": "https://github.com/ZeuxArena/zeux-maze-updates/releases/download/v3.1/Zeux-Maze-v3.1.apk",
-  "notes": "الترقية البصرية 3.1: انعكاسات معدنية وظلال ناعمة وكاميرا سينمائية وزر جودة رسوم."
+  "version": "3.2",
+  "versionCode": 14,
+  "apk": "https://github.com/ZeuxArena/zeux-maze-updates/releases/download/v3.2/Zeux-Maze-v3.2.apk",
+  "notes": "إصلاح 3.2: كاميرا حرة مع العصا وثبات ألوان الجدران والخامات."
 }
