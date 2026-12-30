@@ -1,7 +1,7 @@
 {
   "name": "Maze of Ziox — متاهة زيوكس",
-  "version": "2.9",
-  "versionCode": 12,
-  "apkUrl": "https://github.com/ZeuxArena/zeux-maze-updates/releases/download/v2.9/Zeux-Maze-v2.9.apk",
-  "notes": "إصلاح اختراق الجدران والصخور والجذوع، بلاطات حجرية ثابتة، بطل أوضح على الهاتف، وأصوات سرداب مظلم جديدة كاملة."
+  "version": "3.1",
+  "versionCode": 13,
+  "apk": "https://github.com/ZeuxArena/zeux-maze-updates/releases/download/v3.1/Zeux-Maze-v3.1.apk",
+  "notes": "الترقية البصرية 3.1: انعكاسات معدنية وظلال ناعمة وكاميرا سينمائية وزر جودة رسوم."
 }
