@@ -1,7 +1,7 @@
 {
   "name": "Maze of Ziox — متاهة زيوكس",
-  "version": "2.6",
-  "versionCode": 11,
-  "apkUrl": "https://github.com/ZeuxArena/zeux-maze-updates/releases/download/v2.6/Zeux-Maze-v2.6.apk",
-  "notes": "طين طين وصخر صخر — أرضية طين رطب وجدران كتل صخرية واقعية، مع كل ما في 2.5."
+  "version": "2.9",
+  "versionCode": 12,
+  "apkUrl": "https://github.com/ZeuxArena/zeux-maze-updates/releases/download/v2.9/Zeux-Maze-v2.9.apk",
+  "notes": "إصلاح اختراق الجدران والصخور والجذوع، بلاطات حجرية ثابتة، بطل أوضح على الهاتف، وأصوات سرداب مظلم جديدة كاملة."
 }
