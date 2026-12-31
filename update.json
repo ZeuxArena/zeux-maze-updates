@@ -1,7 +1,7 @@
 {
   "name": "Maze of Ziox — متاهة زيوكس",
-  "version": "4.7",
-  "versionCode": 24,
-  "apk": "https://github.com/ZeuxArena/zeux-maze-updates/releases/download/v4.7/Zeux-Maze-v4.7.apk",
-  "notes": "إصدار 4.7: محاربون هيكليون وكاميرا سلسة وإعدادات وأصوات عظام."
+  "version": "4.9",
+  "versionCode": 26,
+  "apk": "https://github.com/ZeuxArena/zeux-maze-updates/releases/download/v4.9/Zeux-Maze-v4.9.apk",
+  "notes": "إصلاح هجوم الهياكل وBloom والكاميرا وعصا الهاتف وإيقاف اللعب أثناء الإعدادات."
 }
