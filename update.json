@@ -1,7 +1,7 @@
 {
   "name": "Maze of Ziox — متاهة زيوكس",
-  "version": "5.0",
-  "versionCode": 27,
-  "apk": "https://github.com/ZeuxArena/zeux-maze-updates/releases/download/v5.0/Zeux-Maze-v5.0.apk",
-  "notes": "نسخة سلسة للهاتف: إصلاح سقوط الإطارات، نماذج أداء أخف، إخفاء البعيد، أضواء وظلال أخف، ودقة تتكيف تلقائيا."
+  "version": "5.2",
+  "versionCode": 29,
+  "apkUrl": "https://github.com/ZeuxArena/zeux-maze-updates/releases/download/v5.2/Zeux-Maze-v5.2.apk",
+  "notes": "زر إعدادات ⚙ بجانب الخريطة، أصوات حسب المادة، صناديق وفخار يُكسر بالسيف لعملات، قفز والتقاط وقاضية وصد، وتمثال العودة يشفي الصحة كاملة."
 }
